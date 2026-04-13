@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+}
+ul,li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: #333;
+    display: block;
+}
+img{
+    display: block;
+    width: 100%;
+}
+
+.inner{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    background-color: aquamarine;
+}
+.visual-sw{
+    position: relative;
+    width: 100%; 
+}
+.visual-sw .swiper-slide{
+    width: 100%;
+}
+.visual-sw .swiper-slide img{
+    width: 100%;
+}
+
+/* 버튼 커스텀 */
+.swiper-button-next, .swiper-button-prev{
+    color: rgb(255, 77, 240);
+    height: 20px;
+    width: 20px;
+    background-color: rgb(255, 247, 226);
+    border-radius: 50%;
+    padding: 10px;
+}
+.swiper-button-next svg, .swiper-button-prev svg{
+    display: none;
+}
+
+/* 페이지네이션 */
+.swiper-pagination-bullet{
+    background-color: #eee;
+    width: 10px;
+    height: 10px;
+    opacity: 0.5;
+}
+.swiper-pagination-bullet-active{
+    border-radius: 0;
+    width: 27px;
+    height:32px;
+    /* background-color: rgb(255, 88, 116); */
+    background: url("../images/icon_bullet_active.png");
+}
